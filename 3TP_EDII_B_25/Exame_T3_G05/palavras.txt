@@ -1,0 +1,10 @@
+casa
+cara
+capa
+dado
+gato
+pato
+rato
+teto
+bala
+bola

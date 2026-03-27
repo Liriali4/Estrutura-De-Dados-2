@@ -1,0 +1,46 @@
+#códigos do teclado
+
+0- combinação alternativa(space)
+1- simbolos especiais
+2- abc
+3- def
+4- ghi
+5- jkl
+6- mno
+7- pqrs
+8- tuv
+9- wxyz
+
+
+# Sistema de autenticação
+  email;
+  senha;
+
+#Tradução
+  1. Ler o ficheiro com as palavras;
+  2. Traduzir as palavras para a sequência correcta de nºs;
+  3. Adicionar a Trie com a tradução;
+  4. separar as com a mesma sequencia por espaço no campo das palavras traduzidas;
+
+# Menu
+  o Abrir ficheiro com a mensagem;
+  o Inserir nova palavra;
+  o Procurar palavra;
+  o Remover palavra;
+  o Imprimir todas;
+  o Traduzir palavra – insere uma sequência de números e imprime a 
+palavra correspondente. Se a sequência terminar em zero, imprime 
+todas as palavras da mesma sequência;
+  o Sair – Termina o programa;
+
+
+#Interface de Usuário:
+	1. Menu do tala
+	1.2 Depois do login efectuado com sucesso, Menu Principal;
+
+
+#Implementação:
+	*Trie para a organização das sequências de números;
+	*Hash table 
+	
+
